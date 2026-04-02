@@ -16,7 +16,7 @@ const projects = [
   {
     title: "LMS / Portfolio Web Platform",
     description:
-      "Built and deployed a modern web platform using Next.js, Payload CMS, Vercel, NeonDB, and Blob storage under the drishya.fun brand.",
+      "Built and deployed a modern web platform using Next.js, Payload CMS, Vercel, NeonDB, and Blob storage.",
     tech: ["Next.js", "Payload CMS", "Vercel", "NeonDB"],
   },
 ];
@@ -49,16 +49,21 @@ export default function Home() {
     <main className="min-h-screen bg-black text-white">
       <section className="border-b border-white/10">
         <div className="mx-auto max-w-6xl px-6 py-24">
-          <p className="mb-4 text-sm uppercase tracking-[0.25em] text-cyan-400">drishya.fun</p>
+          <p className="mb-4 text-sm uppercase tracking-[0.25em] text-cyan-400">
+            Personal Portfolio
+          </p>
+
           <h1 className="max-w-4xl text-4xl font-bold leading-tight md:text-6xl">
             Drishya Pradhan
           </h1>
+
           <p className="mt-4 text-lg text-zinc-300 md:text-xl">
             Cyber Security Student | Builder | Aspiring Security Professional
           </p>
+
           <p className="mt-6 max-w-2xl text-zinc-400">
             I’m a Cyber Security student in Australia building practical experience through
-            networking, digital forensics, ethical hacking, cloud/data labs, and modern web
+            networking, digital forensics, ethical hacking, cloud and data labs, and modern web
             development.
           </p>
 
@@ -69,6 +74,7 @@ export default function Home() {
             >
               View Projects
             </a>
+
             <a
               href="#contact"
               className="rounded-xl border border-white/15 px-5 py-3 font-medium transition hover:bg-white/5"
@@ -81,7 +87,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl px-6 py-20">
         <h2 className="text-3xl font-semibold">About Me</h2>
-        <p className="mt-6 max-w-3xl text-zinc-400 leading-8">
+        <p className="mt-6 max-w-3xl leading-8 text-zinc-400">
           I’m currently studying Bachelor of Cyber Security at Victoria University and building
           hands-on skills through labs, academic projects, and personal development work. My
           interests include network security, digital forensics, ethical hacking, AWS data
@@ -95,6 +101,7 @@ export default function Home() {
         <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {skills.map((skill) => {
             const Icon = skill.icon;
+
             return (
               <div key={skill.title} className="rounded-2xl border border-white/10 bg-zinc-900 p-6">
                 <Icon className="mb-4 h-6 w-6 text-cyan-400" />
@@ -117,6 +124,7 @@ export default function Home() {
             <div key={project.title} className="rounded-2xl border border-white/10 bg-zinc-900 p-6">
               <h3 className="text-xl font-semibold">{project.title}</h3>
               <p className="mt-4 text-sm leading-7 text-zinc-400">{project.description}</p>
+
               <div className="mt-4 flex flex-wrap gap-2">
                 {project.tech.map((tag) => (
                   <span
@@ -127,8 +135,12 @@ export default function Home() {
                   </span>
                 ))}
               </div>
+
               <div className="mt-6 flex gap-4 text-sm">
-                <a href="#" className="inline-flex items-center gap-2 text-cyan-400 hover:underline">
+                <a
+                  href="#"
+                  className="inline-flex items-center gap-2 text-cyan-400 hover:underline"
+                >
                   View Details <ExternalLink size={16} />
                 </a>
               </div>
@@ -143,9 +155,36 @@ export default function Home() {
           I’m open to internships, graduate opportunities, and professional connections in cyber
           security, IT, and web technology.
         </p>
-        <div className="mt-8 inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-zinc-900 px-5 py-4">
-          <Mail className="text-cyan-400" size={18} />
-          <span className="text-zinc-300">drishyaaus@gmail.com</span>
+
+        <div className="mt-8 space-y-4">
+          <div className="inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-zinc-900 px-5 py-4">
+            <Mail className="text-cyan-400" size={18} />
+            <span className="text-zinc-300">drishyaaus@gmail.com</span>
+          </div>
+
+          <p className="text-zinc-400">
+            GitHub:{" "}
+            <a
+              href="https://github.com/drishyaaapradhan"
+              target="_blank"
+              rel="noreferrer"
+              className="text-cyan-400 hover:underline"
+            >
+              github.com/drishyaaapradhan
+            </a>
+          </p>
+
+          <p className="text-zinc-400">
+            Website:{" "}
+            <a
+              href="https://drishya-portfolio-phi.vercel.app"
+              target="_blank"
+              rel="noreferrer"
+              className="text-cyan-400 hover:underline"
+            >
+              drishya-portfolio-phi.vercel.app
+            </a>
+          </p>
         </div>
       </section>
     </main>
