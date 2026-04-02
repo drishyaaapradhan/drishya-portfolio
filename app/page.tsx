@@ -145,7 +145,7 @@ export default function Home() {
         </p>
         <div className="mt-8 inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-zinc-900 px-5 py-4">
           <Mail className="text-cyan-400" size={18} />
-          <span className="text-zinc-300">your-email@example.com</span>
+          <span className="text-zinc-300">drishyaaus@gmail.com</span>
         </div>
       </section>
     </main>
